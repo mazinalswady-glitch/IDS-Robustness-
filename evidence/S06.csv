@@ -1,0 +1,17 @@
+Dataset,Family,Partition,Feature split rows,Constant fraction,Near constant fraction,Mean modal fraction
+RT,activity,test,120,0.0000,0.0000,0.4646
+RT,activity,train,120,0.0000,0.0000,0.4625
+RT,flags,test,120,0.1000,0.4000,0.7160
+RT,flags,train,120,0.1000,0.4000,0.7167
+RT,interarrival,test,180,0.0000,0.0000,0.0993
+RT,interarrival,train,180,0.0000,0.0000,0.0998
+RT,payload,test,180,0.0000,0.0000,0.2621
+RT,payload,train,180,0.0000,0.0000,0.2615
+Thursday,activity,test,96,0.0000,0.0000,0.8192
+Thursday,activity,train,96,0.0000,0.0000,0.8015
+Thursday,flags,test,144,0.2778,0.4167,0.8452
+Thursday,flags,train,144,0.3056,0.4167,0.8586
+Thursday,interarrival,test,168,0.0000,0.0000,0.2653
+Thursday,interarrival,train,168,0.0000,0.0000,0.2482
+Thursday,payload,test,180,0.0000,0.0667,0.2496
+Thursday,payload,train,180,0.0000,0.0667,0.2512
