@@ -28,7 +28,7 @@ q=pd.read_csv(R/'results/expanded_statistics_120.csv');assert len(q)==120 and in
 for file,expected in [('data/rtiot.csv',json.load(open(R/'grouped_results/protocol_manifest.json'))['source_sha256']),('data/Thursday-LYCOS.zip',m['source']['sha256'])]:
  p=R/file
  if p.exists():assert hashlib.sha256(p.read_bytes()).hexdigest()==expected
-result={'checks':'passed','components':counts,'total_fits':408,'total_metric_records':35160,'expanded_tests':120,'expanded_holm_findings':16,'scope':'Conditional exploratory comparisons; no causal semantic claim; no public repository or DOI issued'}
+result={'checks':'passed','components':counts,'total_fits':408,'total_metric_records':35160,'expanded_tests':120,'expanded_holm_findings':16,'scope':'Conditional exploratory comparisons; no causal semantic claim; public baseline code, no DOI claimed'}
 result['diagnostic_refits']=len(pd.read_csv(R/'mechanism_results/fits.csv'));result['diagnostic_replacement_evaluations']=len(pd.read_csv(R/'mechanism_results/replacement_raw.csv'));result['diagnostic_single_column_evaluations']=len(pd.read_csv(R/'mechanism_results/single_column_raw.csv'));assert result['diagnostic_refits']==84
 result['additional_operating_point_refits']=12;result['additional_operating_point_evaluations']=len(pd.read_csv(R/'mechanism_results/thursday_operating_points.csv'));assert result['additional_operating_point_evaluations']==60
 result['membership_diagnostic_draws']=len(pd.read_csv(R/'mechanism_results/payload_membership_draws.csv'));assert result['membership_diagnostic_draws']==240

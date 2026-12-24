@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib,urllib.request,time,os
 R=Path(__file__).resolve().parent;(R/'data').mkdir(exist_ok=True);(R/'sources').mkdir(exist_ok=True)
+(R/'results').mkdir(exist_ok=True)
+(R/'figures').mkdir(exist_ok=True)
 SOURCES=[('data/rtiot.csv','https://archive.ics.uci.edu/static/public/942/data.csv','289632f1b01a317e86a3cce5e276246ad64e1e6ac03ffd3b16202b9d016d7d90'),('data/Tuesday-LYCOS.zip','https://maupiti-git.univ-lemans.fr/lycos/lycos-ids2017/raw/master/pcap_lycos/Tuesday-WorkingHours.pcap_lycos.zip','f86c47defd159772dc717ce5b717369c04d0ad460d4e76fd6056ec38fbaa7405'),('sources/lycos_labelling.py','https://maupiti-git.univ-lemans.fr/lycos/lycos-ids2017/raw/master/labelling.py','0e9d08f69657e73b5e24e707f2ddcc06cd5e40fbdf8e64be61ea1836d96aa9a1')]
 SOURCES.append(('data/Thursday-LYCOS.zip','https://maupiti-git.univ-lemans.fr/lycos/lycos-ids2017/raw/master/pcap_lycos/Thursday-WorkingHours.pcap_lycos.zip','81e98ffcc0141c9a7bb2686c31af57367fbbb33401f03e78dfdc6a9fd47b6c2f'))
 for relative,url,expected in SOURCES:
@@ -21,3 +23,15 @@ for relative,url,expected in SOURCES:
    temp.unlink(missing_ok=True)
    if attempt==2:raise
    time.sleep(5)
+
+# Log verified archives even if the raw files were cached.
+import json, zipfile
+for relative,url,expected in SOURCES:
+    if relative.endswith('.zip'):
+        path=R/relative
+        with zipfile.ZipFile(path) as archive:
+            bad=archive.testzip()
+            if bad is not None:raise ValueError(f'CRC error in {bad}')
+        label=path.name.split('-')[0].lower()
+        metadata=dict(url=url,bytes=path.stat().st_size,sha256=expected,crc_verified=True)
+        (R/'results'/f'{label}_download.json').write_text(json.dumps(metadata,indent=2),encoding='utf8')

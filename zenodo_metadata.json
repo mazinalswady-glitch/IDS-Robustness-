@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Model Dependent Sensitivity to Semantic Feature Group Outages in Network Intrusion Detection",
+    "title": "Telemetry outage sensitivity in intrusion detection — replication and evidence audit",
     "upload_type": "software",
     "creators": [
       {
@@ -8,16 +8,16 @@
         "affiliation": "Northern Technical University, Iraq"
       }
     ],
-    "description": "Executed research code and metrics for model-dependent feature-family outage sensitivity, with twenty random draws per family, training-only information and correlation controls, and official corrected LYCOS Thursday temporal replication. Exploratory statistics, matching diagnostics and limitations are included. Source code repository: https://github.com/mazinalswady-glitch/IDS-Robustness-. Evaluation records are included in the archival upload package. No archival DOI has yet been issued.",
+    "description": "Code and summary evidence for comparing feature-family outages against matched controls. Includes a secondary audit from rounded tables, not original per-fit records. The external validation script is prospective. No archival DOI has been assigned.",
     "keywords": [
       "intrusion detection",
       "missing data",
       "semantic outages",
       "reproducibility"
     ],
-    "version": "0.8.1"
+    "version": "0.9.0-rc1"
   },
-  "title": "Model Dependent Sensitivity to Semantic Feature Group Outages in Network Intrusion Detection",
-  "version": "0.8.1",
-  "description": "Executed research code and metrics for model-dependent feature-family outage sensitivity, with twenty random draws per family, training-only information and correlation controls, and official corrected LYCOS Thursday temporal replication. Exploratory statistics, matching diagnostics and limitations are included. No archival DOI has yet been issued."
+  "title": "Telemetry outage sensitivity in intrusion detection — replication and evidence audit",
+  "version": "0.9.0-rc1",
+  "description": "Code and summary evidence for comparing feature-family outages against matched controls. Includes a secondary audit from rounded tables, not original per-fit records. The external validation script is prospective. No archival DOI has been assigned."
 }

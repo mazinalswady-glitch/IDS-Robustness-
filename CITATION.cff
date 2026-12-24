@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: Please cite this software and the associated manuscript.
-title: Model Dependent Sensitivity to Semantic Feature Group Outages in Network Intrusion Detection
-version: 0.8.1
+title: Telemetry outage sensitivity in intrusion detection — replication and evidence audit
+version: 0.9.0-rc1
 authors:
   - family-names: Hamid
     given-names: Mazin Mohammed
