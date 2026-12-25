@@ -2,9 +2,11 @@ cff-version: 1.2.0
 message: Please cite this software and the associated manuscript.
 title: Telemetry outage sensitivity in intrusion detection — replication and evidence audit
 version: 0.9.0-rc1
+doi: "10.5281/zenodo.25600779"
 authors:
   - family-names: Hamid
     given-names: Mazin Mohammed
+    orcid: "https://orcid.org/0009-0009-5772-8434"
     affiliation: Northern Technical University, Iraq
     email: mazin.mohammed@ntu.edu.iq
 type: software
